@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Instagram</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="instagram-wordmark" href="#" aria-label="Instagram">Instagram</a>
+    <nav class="side-nav">
+      <button class="nav-item active" type="button" data-view="home" aria-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.4 12 2l9.5 7.4v10.1a2 2 0 0 1-2 2h-5v-7h-5v7h-5a2 2 0 0 1-2-2Z"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" type="button" id="search-nav" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 5 5"/></svg>
+        <span>Search</span>
+      </button>
+      <button class="nav-item" type="button" data-view="explore" aria-label="Explore">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.1 5.5-5.5 2.1 2.1-5.5Z"/></svg>
+        <span>Explore</span>
+      </button>
+      <button class="nav-item" type="button" data-view="reels" aria-label="Reels">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m3 9 18 0M8 3l3 6m2-6 3 6m-4 3.5 5 3-5 3Z"/></svg>
+        <span>Reels</span>
+      </button>
+      <button class="nav-item" type="button" id="messages-nav" aria-label="Messages">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7.2 20-4.3-8.5L2 9.2Z"/><path d="m10.5 13.5 4-4"/></svg>
+        <span>Messages</span>
+        <span class="nav-badge">3</span>
+      </button>
+      <button class="nav-item" type="button" id="notifications-nav" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+        <span>Notifications</span>
+      </button>
+      <button class="nav-item" type="button" id="create-nav" aria-label="Create">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>
+        <span>Create</span>
+      </button>
+      <button class="nav-item" type="button" data-view="profile" aria-label="Profile">
+        <img class="nav-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="">
+        <span>Profile</span>
+      </button>
+    </nav>
+    <button class="nav-item more-nav" type="button" aria-label="More">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+      <span>More</span>
+    </button>
+  </aside>
+
+  <main class="main-feed">
+    <div class="mobile-header">
+      <a class="instagram-wordmark" href="#">Instagram</a>
+      <div>
+        <button class="icon-button" id="mobile-notifications" type="button" aria-label="Notifications">
+          <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+        </button>
+        <button class="icon-button" id="mobile-messages" type="button" aria-label="Messages">
+          <svg viewBox="0 0 24 24"><path d="m22 2-7.2 20-4.3-8.5L2 9.2Z"/><path d="m10.5 13.5 4-4"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <section class="stories" aria-label="Stories">
+      <button class="story" type="button" data-story="Your story">
+        <span class="story-ring own"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=85" alt=""><b>+</b></span>
+        <span>Your story</span>
+      </button>
+      <button class="story" type="button" data-story="mika.chen"><span class="story-ring"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=85" alt=""></span><span>mika.chen</span></button>
+      <button class="story" type="button" data-story="noahfilms"><span class="story-ring"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=85" alt=""></span><span>noahfilms</span></button>
+      <button class="story" type="button" data-story="sophiab"><span class="story-ring"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=160&q=85" alt=""></span><span>sophiab</span></button>
+      <button class="story" type="button" data-story="ontheroad"><span class="story-ring"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=85" alt=""></span><span>ontheroad</span></button>
+      <button class="story" type="button" data-story="studio.moon"><span class="story-ring"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=160&q=85" alt=""></span><span>studio.moon</span></button>
+    </section>
+
+    <div class="feed-tabs" role="tablist" aria-label="Feed">
+      <button class="feed-tab active" type="button" role="tab" aria-selected="true" data-feed="for-you">For you</button>
+      <button class="feed-tab" type="button" role="tab" aria-selected="false" data-feed="following">Following</button>
+    </div>
+    <section class="feed" id="feed" aria-label="Posts"></section>
+    <section class="secondary-view" id="explore-view" aria-label="Explore" hidden>
+      <div class="view-heading"><h1>Explore</h1><p>Discover something new.</p></div>
+      <div class="explore-grid" id="explore-grid"></div>
+    </section>
+    <section class="secondary-view" id="reels-view" aria-label="Reels" hidden></section>
+    <section class="secondary-view profile-view" id="profile-view" aria-label="Your profile" hidden>
+      <div class="profile-heading">
+        <img id="profile-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=85" alt="">
+        <div><h1 id="profile-username">emily.carter</h1><p><span><strong id="profile-post-count">0</strong> posts</span><span><strong id="profile-follower-count">284</strong> followers</span><span><strong id="profile-following-count">316</strong> following</span></p><b id="profile-display-name">Emily Carter</b><span id="profile-bio">Collecting little moments ✨</span><a id="profile-website" class="profile-website" target="_blank" rel="noopener noreferrer" hidden></a><div class="profile-actions" id="profile-actions"></div></div>
+      </div>
+      <div class="profile-tabs" role="tablist" aria-label="Profile posts">
+        <button class="active" type="button" role="tab" aria-selected="true" data-profile-tab="posts">▦　 POSTS</button>
+        <button type="button" role="tab" aria-selected="false" data-profile-tab="saved">▣　 SAVED</button>
+      </div>
+      <div class="explore-grid" id="profile-grid"></div>
+    </section>
+  </main>
+
+  <aside class="suggestions" aria-label="Account suggestions">
+    <div class="account-row">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=85" alt="Emily Carter">
+      <button class="account-profile" type="button" data-profile="emily.carter"><strong>emily.carter</strong><span>Emily Carter</span></button>
+      <button class="text-action" id="switch-account" type="button">Switch</button>
+    </div>
+    <div class="suggestion-heading"><strong>Suggested for you</strong><button type="button">See All</button></div>
+    <div id="suggestion-list">
+      <div class="account-row"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="luna.design"><strong>luna.design</strong><span>Followed by mika.chen</span></button><button class="text-action follow" type="button">Follow</button></div>
+      <div class="account-row"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="alex.travel"><strong>alex.travel</strong><span>New to Instagram</span></button><button class="text-action follow" type="button">Follow</button></div>
+      <div class="account-row"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="daniel.k"><strong>daniel.k</strong><span>Followed by sophiab</span></button><button class="text-action follow" type="button">Follow</button></div>
+      <div class="account-row"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="maya.arts"><strong>maya.arts</strong><span>Popular</span></button><button class="text-action follow" type="button">Follow</button></div>
+      <div class="account-row extra-suggestion"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="framebyframe"><strong>framebyframe</strong><span>Suggested for you</span></button><button class="text-action follow" type="button">Follow</button></div>
+      <div class="account-row extra-suggestion"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="madebyhana"><strong>madebyhana</strong><span>New to Instagram</span></button><button class="text-action follow" type="button">Follow</button></div>
+      <div class="account-row extra-suggestion"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=85" alt=""><button class="account-profile" type="button" data-profile="sam.cooks"><strong>sam.cooks</strong><span>Followed by alex.travel</span></button><button class="text-action follow" type="button">Follow</button></div>
+    </div>
+    <footer class="site-footer">
+      <a href="https://about.instagram.com/" target="_blank" rel="noopener">About</a> · <a href="https://help.instagram.com/" target="_blank" rel="noopener">Help</a> · <a href="https://about.instagram.com/blog/" target="_blank" rel="noopener">Press</a> · <a href="https://developers.facebook.com/docs/instagram-api/" target="_blank" rel="noopener">API</a> · <a href="https://about.instagram.com/about-us/careers" target="_blank" rel="noopener">Jobs</a> · <a href="https://privacycenter.instagram.com/" target="_blank" rel="noopener">Privacy</a> · <a href="https://help.instagram.com/581066165581870" target="_blank" rel="noopener">Terms</a> · <a href="https://www.instagram.com/explore/locations/" target="_blank" rel="noopener">Locations</a><br>
+      <span>© 2026 INSTAGRAM FROM META</span>
+    </footer>
+  </aside>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav-item active" type="button" data-view="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M2.5 9.4 12 2l9.5 7.4v10.1a2 2 0 0 1-2 2h-5v-7h-5v7h-5a2 2 0 0 1-2-2Z"/></svg></button>
+    <button class="mobile-nav-item" type="button" id="mobile-search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 5 5"/></svg></button>
+    <button class="mobile-nav-item" type="button" id="mobile-create" aria-label="Create"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg></button>
+    <button class="mobile-nav-item" type="button" data-view="reels" aria-label="Reels"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m3 9 18 0M8 3l3 6m2-6 3 6m-4 3.5 5 3-5 3Z"/></svg></button>
+    <button class="mobile-nav-item" type="button" data-view="profile" aria-label="Profile"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt=""></button>
+  </nav>
+
+  <aside class="search-panel" id="search-panel" aria-label="Search">
+    <h2>Search</h2>
+    <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 5 5"/></svg><input id="search-input" type="search" placeholder="Search" autocomplete="off"></label>
+    <div class="search-results" id="search-results">
+      <strong>Recent</strong>
+      <button type="button"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt=""><span><b>mika.chen</b><small>Mika Chen · Following</small></span><i>×</i></button>
+    </div>
+  </aside>
+
+  <dialog class="more-dialog" id="more-dialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <h2>More</h2>
+    <button type="button" data-more-action="saved">Saved</button>
+    <button type="button" data-more-action="notifications">Notifications</button>
+    <button type="button" data-more-action="settings">Settings</button>
+    <button type="button" data-more-action="switch">Switch accounts</button>
+  </dialog>
+
+  <dialog class="post-options-dialog" id="post-options-dialog">
+    <button type="button" data-post-option="follow">Follow account</button>
+    <button type="button" data-post-option="copy">Copy link</button>
+    <button type="button" data-post-option="report">Report</button>
+    <button type="button" data-post-option="cancel">Cancel</button>
+  </dialog>
+
+  <dialog class="create-dialog" id="create-dialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <h2 id="create-title">Create new post</h2>
+    <div class="create-preview" id="create-preview">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+      <p>Drag photos and videos here</p>
+      <button type="button" id="choose-file">Select from computer</button>
+      <input id="file-input" type="file" accept="image/*" hidden>
+    </div>
+    <form class="create-details" id="create-form" hidden>
+      <label for="post-caption">Write a caption…</label>
+      <textarea id="post-caption" maxlength="2200" placeholder="Write a caption…"></textarea>
+      <div><span id="caption-count">0/2,200</span><button type="submit" id="share-post" disabled>Share</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="edit-profile-dialog" id="edit-profile-dialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <h2>Edit profile</h2>
+    <form id="edit-profile-form">
+      <div class="profile-photo-editor">
+        <img id="edit-profile-avatar" src="" alt="">
+        <div><strong>Profile photo</strong><span>Update your picture</span></div>
+        <button id="change-profile-photo" type="button">Change photo</button>
+        <input id="profile-photo-input" type="file" accept="image/*" hidden>
+      </div>
+      <label for="profile-display-name-input">Name</label>
+      <input id="profile-display-name-input" type="text" maxlength="40" required>
+      <label for="profile-bio-input">Bio</label>
+      <textarea id="profile-bio-input" maxlength="150" rows="4" aria-describedby="profile-bio-count"></textarea>
+      <span class="profile-bio-count" id="profile-bio-count">0/150</span>
+      <label for="profile-website-input">Website</label>
+      <input id="profile-website-input" type="url" maxlength="200" placeholder="https://example.com">
+      <div class="edit-profile-actions">
+        <button type="button" data-close-profile>Cancel</button>
+        <button type="submit">Save changes</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="activity-dialog" id="activity-dialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <h2>Notifications</h2>
+    <p class="activity-date">TODAY</p>
+    <div class="activity-row"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt=""><p><strong>mika.chen</strong> liked your photo. <span>2h</span></p><img class="activity-thumb" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=100&q=80" alt=""></div>
+    <div class="activity-row"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt=""><p><strong>noahfilms</strong> started following you. <span>5h</span></p><button class="follow" data-follow="noahfilms" type="button">Follow</button></div>
+    <div class="activity-row"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=100&q=80" alt=""><p><strong>sophiab</strong> mentioned you in a comment. <span>1d</span></p><img class="activity-thumb" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=100&q=80" alt=""></div>
+  </dialog>
+
+  <dialog class="messages-dialog" id="messages-dialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <section class="inbox-sidebar">
+      <div class="inbox-heading"><strong>emily.carter</strong><span>Messages</span><button type="button" aria-label="New message">✎</button></div>
+      <label class="inbox-search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 5 5"/></svg><input id="inbox-filter" type="search" placeholder="Search"></label>
+      <div class="inbox-contacts">
+        <button class="inbox-contact active" type="button" data-contact="mika.chen"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt=""><span><b>mika.chen</b><small>That view was so good ✨ · 2m</small></span><i></i></button>
+        <button class="inbox-contact" type="button" data-contact="noahfilms"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt=""><span><b>noahfilms</b><small>Sent a post · 1h</small></span><i></i></button>
+        <button class="inbox-contact" type="button" data-contact="sophiab"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=100&q=80" alt=""><span><b>sophiab</b><small>See you there! · 3h</small></span><i></i></button>
+      </div>
+    </section>
+    <section class="message-thread">
+      <header class="thread-heading"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt=""><strong id="thread-name">mika.chen</strong><span>Active now</span></header>
+      <div class="thread-messages" id="thread-messages"><p class="message-time">TODAY 9:42 AM</p><p class="bubble incoming">You have to come back here with me next summer!</p><p class="bubble outgoing">Already looking at flights ✨</p><p class="bubble incoming">That view was so good ✨</p></div>
+      <form class="message-composer" id="message-form"><button type="button" aria-label="Add attachment">＋</button><input id="message-input" type="text" placeholder="Message…" autocomplete="off"><button type="submit">Send</button></form>
+    </section>
+  </dialog>
+
+  <dialog class="story-dialog" id="story-dialog">
+    <button class="story-close" type="button" aria-label="Close">×</button>
+    <div class="story-view">
+      <div class="story-progress"><span></span></div>
+      <div class="story-header"><img id="story-avatar" src="" alt=""><strong id="story-name"></strong><small>12m</small></div>
+      <img id="story-image" src="" alt="">
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
